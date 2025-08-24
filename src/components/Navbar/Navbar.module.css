@@ -1,0 +1,10 @@
+.bg-navbar {
+    background: #2C3E50;
+}
+
+
+nav {
+z-index: 10000;
+transition: 0.5s all;
+padding-bottom: 40px !important;
+}

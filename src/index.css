@@ -1,0 +1,14 @@
+.nav-link {
+    color: white;
+    width: fit-content;
+}
+
+.nav-link:hover {
+    color: white;
+}
+
+.active {
+    background-color: #1ABC9C;
+    padding: 8px;
+    
+}
